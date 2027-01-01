@@ -26,7 +26,7 @@ sg-sync = { path = "crates/sg-sync" }
 
 anyhow = "1.0"
 async-trait = "0.1"
-russh = "0.65"
+russh = "0.66"
 # Pairing crypto. X25519 for the key agreement, ChaCha20-Poly1305 for the payload — both already
 # pulled in transitively by russh, so this adds no new supply chain.
 x25519-dalek = { version = "3.0", features = ["static_secrets"] }
@@ -41,7 +41,7 @@ thiserror = "2.0"
 tokio = { version = "1.53", features = ["rt-multi-thread", "macros", "net", "time", "sync", "io-util"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
-uniffi = "0.32"
+uniffi = "0.33"
 
 [profile.release]
 lto = "thin"
