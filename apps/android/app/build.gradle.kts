@@ -61,10 +61,10 @@ android {
 }
 
 dependencies {
-    val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
 
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("androidx.activity:activity-compose:1.13.0")
     implementation("androidx.compose.ui:ui")
@@ -82,7 +82,7 @@ dependencies {
     // The record format is pure Kotlin plus org.json, so it is tested on the JVM rather than on a
     // device: a test that needs an emulator is a test that does not run.
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.json:json:20260814")
+    testImplementation("org.json:json:20261213")
 
     // Passwords and passphrases, encrypted with a key held in the Android Keystore.
     implementation("androidx.security:security-crypto:1.1.0")
